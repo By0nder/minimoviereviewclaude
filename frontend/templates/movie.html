@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ movie.title }} — Reseñas</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>{{ movie.title }}</h1>
+      <a class="btn" href="/">← Volver</a>
+    </header>
+    <main>
+      <section class="new-review">
+        <h2>Escribir reseña</h2>
+        <form method="post">
+          <label>Usuario<br><input type="text" name="username" required></label>
+          <label>Rating (0-10)<br><input type="number" name="rating" min="0" max="10" step="0.5" required></label>
+          <label>Reseña<br><textarea name="text" rows="4" required></textarea></label>
+          <button type="submit">Publicar</button>
+        </form>
+      </section>
+
+      <section class="reviews">
+        <h2>Reseñas</h2>
+        {% if reviews %}
+          {% for r in reviews %}
+            <article class="review">
+              <div class="meta">
+                <strong>{{ r.username }}</strong> — <small>{{ r.date[:10] }}</small>
+                <span class="rating">{{ r.rating }}/10</span>
+              </div>
+              <p>{{ r.text }}</p>
+            </article>
+          {% endfor %}
+        {% else %}
+          <p>No hay reseñas todavía. Sé el primero.</p>
+        {% endif %}
+      </section>
+    </main>
+  </body>
+</html>

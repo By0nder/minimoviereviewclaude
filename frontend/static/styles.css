@@ -1,0 +1,14 @@
+body{font-family:system-ui,Arial;background:#f4f4f7;color:#111;margin:0;padding:0}
+header{background:#222;color:white;padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center}
+h1{margin:0;font-size:1.25rem}
+main{padding:1.5rem}
+.movies{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.movie-card{background:white;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.btn{display:inline-block;margin-top:.5rem;padding:.4rem .6rem;border-radius:6px;background:#0077cc;color:white;text-decoration:none}
+.new-review, .reviews{background:white;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06);margin-bottom:1rem}
+.review{border-bottom:1px solid #eee;padding:0.6rem 0}
+.meta{display:flex;justify-content:space-between;align-items:center}
+.rating{background:#eee;padding:.2rem .4rem;border-radius:4px}
+form label{display:block;margin-bottom:.6rem}
+input,textarea{width:100%;padding:.5rem;border:1px solid #ddd;border-radius:6px}
+button{padding:.6rem 1rem;border-radius:8px;border:0;background:#0077cc;color:white}
